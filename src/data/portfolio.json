@@ -93,7 +93,7 @@
     {
       "title": "Comercial Web Plus",
       "category": "APIs e sistemas",
-      "description": "Ferramenta interna de prospecção e vendas: busca de empresas por município e segmento, cadastro de oportunidades, responsáveis, etapas do funil e acompanhamento de projetos. Integra fontes cadastrais e de mapas; código privado.",
+      "description": "Ferramenta interna de prospecção e vendas: busca de empresas por município e segmento, cadastro de oportunidades e acompanhamento do funil. Inclui propostas comerciais vinculadas a leads ou empresas, com edição versionada, condições de pagamento e exportação em PDF. Integra fontes cadastrais e de mapas; código privado.",
       "stack": [
         "Node.js",
         "SQLite",
