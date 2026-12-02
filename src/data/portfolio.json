@@ -93,7 +93,7 @@
     {
       "title": "Comercial Web Plus",
       "category": "APIs e sistemas",
-      "description": "CRM interno da Web Plus para buscar empresas por município e segmento, cadastrar oportunidades e acompanhar o funil de vendas. O menu principal organiza as ferramentas em Expansão, Comercial, Operação e Inteligência, com busca por telas e leads. A Central de Crescimento reúne previsões de vendas ponderadas pela probabilidade informada, retornos pendentes e um radar que explica por que cada oportunidade foi priorizada. A ficha do lead registra diagnóstico, próximo passo e histórico de contatos. O sistema gera propostas com condições de pagamento, histórico de versões e exportação em PDF. As versões de teste para Android e Windows acessam o mesmo CRM online.",
+      "description": "CRM interno da Web Plus para buscar empresas por município e segmento, cadastrar oportunidades e acompanhar o funil de vendas. O menu principal organiza as ferramentas em Expansão, Comercial, Operação e Inteligência, com busca por telas e leads. O painel inicial mostra o valor das negociações e propostas, retornos vencidos, projetos aguardando cliente e oportunidades prioritárias. A Central de Crescimento reúne previsões de vendas ponderadas pela probabilidade informada, retornos pendentes e um radar que explica por que cada oportunidade foi priorizada. A ficha do lead registra diagnóstico, próximo passo e histórico de contatos. O sistema gera propostas com condições de pagamento, histórico de versões e exportação em PDF. As versões de teste para Android e Windows acessam o mesmo CRM online.",
       "stack": [
         "Node.js",
         "SQLite",
