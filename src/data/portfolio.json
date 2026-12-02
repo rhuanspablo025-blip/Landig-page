@@ -97,7 +97,9 @@
       "stack": [
         "Node.js",
         "SQLite",
-        "Turso/libSQL"
+        "Turso/libSQL",
+        "Electron",
+        "Android WebView"
       ],
       "featured": false,
       "preview": "/images/projects/comercial-web-plus.svg",
