@@ -93,7 +93,7 @@
     {
       "title": "Comercial Web Plus",
       "category": "APIs e sistemas",
-      "description": "Sistema interno da Web Plus que conecta prospecção, vendas e pós-venda. O CRM busca empresas por município e segmento, acompanha oportunidades no funil e gera propostas versionadas em PDF. No Web Plus OS, a equipe acompanha clientes e projetos, registra chamados com prazo de atendimento e cria tarefas de desenvolvimento vinculadas a eles. O sistema também relaciona peças de marketing a campanhas de tráfego e registra contas a pagar e a receber. O painel da diretoria reúne prioridades, prazos, dados de vendas e lançamentos financeiros, com histórico de alterações nos registros operacionais. Gastos de mídia e pagamentos são informados pela equipe. As versões de teste para Android e Windows acessam o mesmo sistema online.",
+      "description": "Sistema interno da Web Plus para acompanhar clientes da prospecção ao pós-venda. O CRM busca empresas por município e segmento, organiza o funil de vendas e gera propostas versionadas em PDF. No Web Plus OS, chamados com prazo de atendimento podem gerar tarefas técnicas com dependências e registro de horas. A carteira por cliente reúne projetos, demandas, horas e recebíveis. A central de decisões prioriza itens vencidos e próximos prazos. O sistema relaciona peças de marketing a campanhas de tráfego, registra contas a pagar e a receber e exige revisão de outro administrador antes de marcar despesas como pagas ou peças como publicadas. As decisões ficam no histórico. Gastos de mídia e pagamentos são informados pela equipe. As versões de teste para Android e Windows acessam o mesmo sistema online.",
       "stack": [
         "Node.js",
         "SQLite",
