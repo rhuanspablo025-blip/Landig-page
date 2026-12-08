@@ -93,13 +93,14 @@
     {
       "title": "Comercial Web Plus",
       "category": "APIs e sistemas",
-      "description": "Sistema interno da Web Plus para acompanhar clientes da prospecção ao pós-venda. O CRM busca empresas por município e segmento, organiza o funil de vendas e gera propostas versionadas em PDF. No Web Plus OS, chamados com prazo de atendimento podem gerar tarefas técnicas com dependências e registro de horas. A carteira por cliente reúne projetos, demandas, horas e recebíveis. A central de decisões prioriza itens vencidos e próximos prazos. Um mapa interativo mostra como setores, clientes, projetos e demandas se relacionam e destaca pendências. O sistema relaciona peças de marketing a campanhas de tráfego, registra contas a pagar e a receber e exige revisão de outro administrador antes de marcar despesas como pagas ou peças como publicadas. As decisões ficam no histórico. Gastos de mídia e pagamentos são informados pela equipe. A central de notificações registra novos compromissos e alterações em reuniões, propostas e ordens de serviço. Há suporte a alertas no navegador com permissão de push, a consultas periódicas em segundo plano no Android e a alertas no Windows enquanto o app roda na bandeja. Os aplicativos mostram a versão instalada, avisam quando há atualização e exibem as notas da versão.",
+      "description": "Sistema interno da Web Plus para acompanhar clientes da prospecção ao pós-venda. O CRM busca empresas por município e segmento, organiza o funil de vendas e gera propostas versionadas em PDF. No Web Plus OS, chamados com prazo de atendimento podem gerar tarefas técnicas com dependências e registro de horas. A carteira por cliente reúne projetos, demandas, horas e recebíveis. A central de decisões prioriza itens vencidos e próximos prazos. Um mapa interativo mostra como setores, clientes, projetos e demandas se relacionam e destaca pendências. O sistema relaciona peças de marketing a campanhas de tráfego, registra contas a pagar e a receber e exige revisão de outro administrador antes de marcar despesas como pagas ou peças como publicadas. As decisões ficam no histórico. Gastos de mídia e pagamentos são informados pela equipe. A central de notificações registra novos compromissos e alterações em reuniões, propostas e ordens de serviço. Há suporte a alertas no navegador com permissão de push, a consultas periódicas em segundo plano no Android e a alertas no Windows enquanto o app roda na bandeja. Os aplicativos mostram a versão instalada, avisam quando há atualização e exibem as notas da versão. Há também uma prévia interna do aplicativo Android com telas nativas para consultar leads, agenda, setores, propostas e avisos, além de cadastrar leads e reuniões. A prévia usa a API autenticada do Comercial e está em teste.",
       "stack": [
         "Node.js",
         "SQLite",
         "Turso/libSQL",
         "Electron",
-        "Android WebView"
+        "Android WebView",
+        "Java (Android, prévia)"
       ],
       "featured": false,
       "preview": "/images/projects/comercial-web-plus.svg",
