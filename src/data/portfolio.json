@@ -67,6 +67,18 @@
       "previewCaption": "EM PRODUÇÃO"
     },
     {
+      "title": "Zynt Nexus",
+      "category": "Sites e landing pages",
+      "description": "Site institucional da Zynt Nexus, iniciativa independente de Rhuan Pablo. Apresenta a marca e suas frentes de atuação em desenvolvimento de sistemas, sites, automações e integrações.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript"
+      ],
+      "url": "https://zynt-nexus.vercel.app/",
+      "featured": false
+    },
+    {
       "title": "AgendaFlow",
       "category": "SaaS e produto",
       "description": "Sistema de agendamentos para estabelecimentos com cadastro de serviços e profissionais, disponibilidade, página pública de reservas e painel. A arquitetura separa frontend Next.js e API FastAPI com PostgreSQL, além de prever lembretes.",
