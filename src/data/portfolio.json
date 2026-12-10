@@ -79,6 +79,19 @@
       "featured": false
     },
     {
+      "title": "Zynt Nexus Instagram AI",
+      "category": "APIs e sistemas",
+      "description": "Ferramenta em desenvolvimento da Zynt Nexus para pesquisa de empresas e atendimento assistido no Instagram. Usa fontes públicas para identificar sinais de presença digital, gera rascunhos de resposta com Ollama e registra contatos e lembretes em um banco SQLite próprio. A página pública mostra o estado do serviço. O atendimento depende de um servidor persistente e das permissões da Meta.",
+      "stack": [
+        "Node.js",
+        "SQLite",
+        "Ollama",
+        "Docker Compose"
+      ],
+      "url": "https://zynt-nexus-instagram-ai.vercel.app/",
+      "featured": false
+    },
+    {
       "title": "AgendaFlow",
       "category": "SaaS e produto",
       "description": "Sistema de agendamentos para estabelecimentos com cadastro de serviços e profissionais, disponibilidade, página pública de reservas e painel. A arquitetura separa frontend Next.js e API FastAPI com PostgreSQL, além de prever lembretes.",
