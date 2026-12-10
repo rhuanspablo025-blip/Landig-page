@@ -81,12 +81,14 @@
     {
       "title": "Zyra · Zynt Nexus",
       "category": "APIs e sistemas",
-      "description": "Assistente em desenvolvimento da Zynt Nexus para pesquisa de empresas e atendimento assistido no Instagram. A interface web reúne chat, histórico local de conversas e painéis de oportunidades, rascunhos e acompanhamentos. O serviço usa Ollama para gerar respostas e rascunhos e mantém os contatos em SQLite. O chat depende da conexão com o servidor do Ollama. O atendimento no Instagram requer as permissões da Meta.",
+      "description": "Assistente em desenvolvimento da Zynt Nexus para pesquisa de empresas e atendimento assistido no Instagram. O modo de homologação permite conversar com um modelo executado no navegador via WebGPU ou CPU, após o download inicial. A interface mantém histórico local e oferece painéis de oportunidades, rascunhos e acompanhamentos. O servidor com Ollama e SQLite é separado. A pesquisa integrada, os dados compartilhados e o atendimento real dependem desse servidor e das credenciais dos serviços externos.",
       "stack": [
         "Node.js",
         "SQLite",
         "Ollama",
-        "Docker Compose"
+        "Docker Compose",
+        "WebLLM",
+        "Transformers.js"
       ],
       "url": "https://zynt-nexus-instagram-ai.vercel.app/",
       "featured": false
