@@ -8,3 +8,12 @@
 .contact-section{background:radial-gradient(circle at 5% 10%,#441b2b,transparent 45%),var(--night)}
 .contact-form{background:#241821}.button-dark,.cookie-accept,.project-visual.has-preview>.preview-state{color:#160b10}.button-dark:hover{background:#ff8892}
 @media(max-width:600px){.brand-symbol{width:34px;height:34px}.footer-brand{flex-wrap:wrap}}
+
+/* O menu permanece visível durante a leitura e respeita movimento reduzido. */
+.site-shell .topbar{position:sticky;top:0;height:auto;min-height:74px;backdrop-filter:blur(14px)}
+.site-shell section[id]{scroll-margin-top:88px}
+@supports (animation-timeline:scroll()){
+  .site-shell .topbar{animation:portfolio-nav-compact linear both;animation-timeline:scroll(root block);animation-range:0px 160px}
+  @keyframes portfolio-nav-compact{from{min-height:86px}to{min-height:68px}}
+}
+@media(prefers-reduced-motion:reduce){.site-shell .topbar{animation:none}}
