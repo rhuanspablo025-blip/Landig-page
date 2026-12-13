@@ -50,6 +50,12 @@ function App() {
 
   useEffect(() => { document.documentElement.dataset.theme = dark ? 'dark' : 'light'; }, [dark]);
   useEffect(() => {
+    if (!menuOpen) return;
+    const closeOnEscape = (event: KeyboardEvent) => { if (event.key === 'Escape') setMenuOpen(false); };
+    window.addEventListener('keydown', closeOnEscape);
+    return () => window.removeEventListener('keydown', closeOnEscape);
+  }, [menuOpen]);
+  useEffect(() => {
     document.querySelectorAll<HTMLInputElement>('input[type="email"]').forEach((input) => input.removeAttribute('pattern'));
   }, []);
   useEffect(() => {
@@ -84,8 +90,8 @@ function App() {
   return <div className="site-shell">
     <header className="topbar">
       <a className="brand" href="#inicio" onClick={() => setMenuOpen(false)}><img className="brand-symbol" src="/images/zynt-symbol.png" alt="" /><span className="brand-wordmark">rhuan<span>pablo</span><i>.</i><small>FUNDADOR DA ZYNT NEXUS</small></span></a>
-      <button className="menu-toggle" aria-label="Abrir menu" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
-      <nav className={menuOpen ? 'nav open' : 'nav'}>{siteContent.nav.map((item) => <a key={item} href={item === 'Sobre mim' ? '#sobre-mim' : `#${item.toLowerCase()}`} onClick={() => setMenuOpen(false)}>{item}</a>)}<a className="nav-cta" href="#contato" onClick={() => setMenuOpen(false)}>Vamos conversar <ArrowUpRight size={15} /></a></nav>
+      <button className="menu-toggle" aria-label={menuOpen ? "Fechar menu" : "Abrir menu"} aria-expanded={menuOpen} aria-controls="portfolio-nav" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X /> : <Menu />}</button>
+      <nav id="portfolio-nav" className={menuOpen ? 'nav open' : 'nav'} aria-label="Navegação principal">{siteContent.nav.map((item) => <a key={item} href={item === 'Sobre mim' ? '#sobre-mim' : `#${item.toLowerCase()}`} onClick={() => setMenuOpen(false)}>{item}</a>)}<a className="nav-cta" href="#contato" onClick={() => setMenuOpen(false)}>Vamos conversar <ArrowUpRight size={15} /></a></nav>
       <button className="theme-button" aria-label="Alternar tema" onClick={() => setDark(!dark)}>{dark ? <Sun size={17} /> : <Moon size={17} />}</button>
     </header>
 
