@@ -1,12 +1,69 @@
+/* Tokens oficiais: comercial-web-plus/public/zynt.css */
+:root {
+  --zx-graphite:      #090a0d;
+  --zx-graphite-2:    #141318;
+  --zx-graphite-3:    #1c1b22;
+  --zx-graphite-4:    #2a2932;
+  --zx-graphite-5:    #3a3844;
+  --zx-white:         #ffffff;
+  --zx-blue:          #0866ff;
+  --zx-blue-strong:   #0653d6;
+  --zx-blue-deep:     #0b3fa8;
+  --zx-blue-soft:     #e8f0ff;
+  --zx-blue-100:      #f1f6ff;
+  --zx-cyan:          #4cc7ff;
+  --zx-cyan-soft:     #d9f3ff;
+  --zx-success:       #12a06a;
+  --zx-success-soft:  #e2f6ee;
+  --zx-warning:       #c9820d;
+  --zx-warning-soft:  #fdf1da;
+  --zx-danger:        #d92b38;
+  --zx-danger-soft:   #fdecee;
+  --zx-info:          var(--zx-blue);
+  --zx-info-soft:     var(--zx-blue-soft);
+  --zx-bg:            #f4f6f9;
+  --zx-surface:       #ffffff;
+  --zx-surface-2:     #f8fafc;
+  --zx-border:        #e2e8f0;
+  --zx-border-strong: #cfd8e3;
+  --zx-ink:           #111820;
+  --zx-ink-2:         #3a4655;
+  --zx-text:          #1b2430;
+  --zx-muted:         #5f6c7b;
+  --zx-font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --zx-radius-sm: 8px;
+  --zx-radius: 10px;
+  --zx-radius-lg: 14px;
+  --zx-shadow-sm: 0 1px 2px #0a1a2e0d;
+  --zx-shadow: 0 8px 24px #0a1a2e0d;
+  --zx-shadow-lg: 0 18px 48px #0a1a2e1a;
+  --zx-topbar-h: 60px;
+}
+:root[data-theme="dark"] {
+  --zx-bg:            #0b0c10;
+  --zx-surface:       #14151b;
+  --zx-surface-2:     #1a1c24;
+  --zx-border:        #262a35;
+  --zx-border-strong: #343a48;
+  --zx-ink:           #f2f5fa;
+  --zx-ink-2:         #cbd3e0;
+  --zx-text:          #e6eaf2;
+  --zx-muted:         #97a2b4;
+  --zx-blue-soft:     #152238;
+  --zx-blue-100:      #111a2b;
+  --zx-success-soft:  #0f2a22;
+  --zx-warning-soft:  #2a2310;
+  --zx-danger-soft:   #2b1418;
+}
 .brand-symbol{width:42px;height:42px;object-fit:contain;flex:none}
 .about-logo{position:relative;z-index:1;width:min(68%,270px);aspect-ratio:1;object-fit:contain;align-self:center;margin:auto 0}
 .footer-brand{display:flex;align-items:center;gap:16px}.footer-brand img{width:96px;height:40px;object-fit:contain}
-:root{--night:#0a0c10;--deep:#16151b;--blue:#282029;--gold:#df2637;--gold-deep:#b91c30;--fog:#f2e9eb;--soft:#f2e9eb}
-:root[data-theme="dark"]{--gold-deep:#ff7783;--soft:#211a20;--paper:#15151a;--panel:#232027;--line:#45343b}
-.hero{background:radial-gradient(circle at 73% 30%,#421b28 0%,transparent 39%),var(--night)}
-.about-me-panel{background:radial-gradient(circle at 52% 48%,#40202a 0%,#171217 58%,var(--night) 100%)}
-.contact-section{background:radial-gradient(circle at 5% 10%,#441b2b,transparent 45%),var(--night)}
-.contact-form{background:#241821}.button-dark,.cookie-accept,.project-visual.has-preview>.preview-state{color:#160b10}.button-dark:hover{background:#ff8892}
+:root{--night:#090a0d;--deep:#141318;--blue:#2a2932;--gold:#0866ff;--gold-deep:#0653d6;--fog:#e8f0ff;--soft:#e8f0ff}
+:root[data-theme="dark"]{--gold-deep:#4cc7ff;--soft:#152238;--paper:#0b0c10;--panel:#14151b;--line:#343a48}
+.hero{background:radial-gradient(circle at 73% 30%,#0b3fa8 0%,transparent 39%),var(--night)}
+.about-me-panel{background:radial-gradient(circle at 52% 48%,#152238 0%,#141318 58%,var(--night) 100%)}
+.contact-section{background:radial-gradient(circle at 5% 10%,#0b3fa8,transparent 45%),var(--night)}
+.contact-form{background:#1c1b22}.button-dark,.cookie-accept,.project-visual.has-preview>.preview-state{color:#ffffff}.button-dark:hover{background:#4cc7ff}
 @media(max-width:600px){.brand-symbol{width:34px;height:34px}.footer-brand{flex-wrap:wrap}}
 
 /* O menu permanece visível durante a leitura e respeita movimento reduzido. */
@@ -17,3 +74,9 @@
   @keyframes portfolio-nav-compact{from{min-height:86px}to{min-height:68px}}
 }
 @media(prefers-reduced-motion:reduce){.site-shell .topbar{animation:none}}
+
+:root{--night:var(--zx-graphite);--deep:var(--zx-graphite-2);--blue:var(--zx-graphite-4);--gold:var(--zx-blue);--gold-deep:var(--zx-blue-strong);--paper:var(--zx-bg);--fog:var(--zx-blue-soft);--soft:var(--zx-blue-soft);--ink:var(--zx-ink);--muted:var(--zx-muted);--line:var(--zx-border);--panel:var(--zx-surface);font-family:var(--zx-font)}
+:root[data-theme="dark"]{--gold-deep:#7fb0ff;--paper:var(--zx-bg);--fog:var(--zx-blue-soft);--soft:var(--zx-surface-2);--ink:var(--zx-ink);--muted:var(--zx-muted);--line:var(--zx-border);--panel:var(--zx-surface)}
+body,button,input,textarea,h1,h2,h3{font-family:var(--zx-font)}
+::selection{background:var(--zx-blue);color:#fff}
+.button-gold,.button-dark,.cookie-accept{color:#fff}
