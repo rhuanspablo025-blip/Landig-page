@@ -236,14 +236,15 @@
     {
       "title": "E.S.L & Empreendimentos",
       "category": "Sites e landing pages",
-      "description": "Continuidade e reformulação de um site institucional de cliente iniciado por outro desenvolvedor. Trabalho recente na apresentação responsiva, animação 3D da marca, carrossel de parceiros e fluxo de contato validado que encaminha ao WhatsApp. O painel administrativo está apenas em prévia local; a persistência e a publicação de projetos dependem de uma etapa posterior.",
+      "description": "Continuidade e reformulação de um site institucional de cliente iniciado por outro desenvolvedor. Trabalho recente na apresentação responsiva, animação 3D da marca, carrossel de parceiros e fluxo de contato validado que encaminha ao WhatsApp. O painel administrativo já usa autenticação e persistência no Neon para conteúdo, clientes, projetos e solicitações de contato. Projetos só aparecem no site após publicação e autorização da empresa.",
       "stack": [
         "React",
         "TypeScript",
         "TanStack Start",
         "Three.js"
       ],
-      "featured": false
+      "featured": false,
+      "url": "https://els-fundation.vercel.app/"
     },
     {
       "title": "Ficha de treino Gilmarcio",
