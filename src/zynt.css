@@ -1,7 +1,7 @@
 .brand-symbol{width:42px;height:42px;object-fit:contain;flex:none}
 .about-logo{position:relative;z-index:1;width:min(68%,270px);aspect-ratio:1;object-fit:contain;align-self:center;margin:auto 0}
 .footer-brand{display:flex;align-items:center;gap:16px}.footer-brand img{width:96px;height:40px;object-fit:contain}
-:root{--night:#0a0c10;--deep:#16151b;--blue:#282029;--gold:#ef5663;--gold-deep:#c73749;--fog:#f2e9eb;--soft:#f2e9eb}
+:root{--night:#0a0c10;--deep:#16151b;--blue:#282029;--gold:#df2637;--gold-deep:#b91c30;--fog:#f2e9eb;--soft:#f2e9eb}
 :root[data-theme="dark"]{--gold-deep:#ff7783;--soft:#211a20;--paper:#15151a;--panel:#232027;--line:#45343b}
 .hero{background:radial-gradient(circle at 73% 30%,#421b28 0%,transparent 39%),var(--night)}
 .about-me-panel{background:radial-gradient(circle at 52% 48%,#40202a 0%,#171217 58%,var(--night) 100%)}
