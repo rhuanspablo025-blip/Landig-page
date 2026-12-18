@@ -122,8 +122,8 @@
     {
       "title": "VEXYON Nano",
       "category": "APIs e sistemas",
-      "description": "Pesquisa da Zynt Nexus sobre modelos de linguagem compactos em português, com pré-treinamento e avaliação de conversa em PyTorch. O leitor web recebe um texto e uma pergunta, seleciona o trecho que contém a resposta e sinaliza quando não consegue identificá-lo.",
-      "url": "https://vexyon-leitura.vercel.app/",
+      "description": "Pesquisa da Zynt Nexus sobre modelos de linguagem compactos em português. No laboratório público, o VEXYON V12 Fast gera texto com pesos próprios após 5.000 etapas de pré-treinamento. Cada envio é independente e as respostas ainda podem ser incoerentes. Em uma aplicação separada, o leitor procura a resposta em um trecho do texto fornecido.",
+      "url": "https://vexyon-v12-lab.vercel.app/",
       "stack": [
         "Python",
         "PyTorch",
