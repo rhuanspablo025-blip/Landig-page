@@ -122,7 +122,8 @@
     {
       "title": "VEXYON Nano",
       "category": "APIs e sistemas",
-      "description": "Projeto de pesquisa da Zynt Nexus para desenvolver um modelo de linguagem compacto em português. Usa Python e PyTorch para pré-treinamento, ajuste conversacional e avaliação dos modelos. Os candidatos desta rodada seguem em avaliação e ainda precisam demonstrar qualidade suficiente para uso em produção.",
+      "description": "Pesquisa da Zynt Nexus sobre modelos de linguagem compactos em português, com pré-treinamento e avaliação de conversa em PyTorch. O leitor web recebe um texto e uma pergunta, seleciona o trecho que contém a resposta e sinaliza quando não consegue identificá-lo.",
+      "url": "https://vexyon-leitura.vercel.app/",
       "stack": [
         "Python",
         "PyTorch",
